@@ -1,0 +1,215 @@
+*
+{
+    font-family: Roboto;
+    box-sizing: border-box;
+}
+
+body
+{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-width: 100vh;
+}
+
+header
+{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    height: 30vh;
+}
+
+nav
+{
+    padding:0 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul
+{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+a
+{
+    text-decoration: none;
+}
+
+.header-logo
+{
+    font-size: 24px;
+    color: #f9faf8;
+}
+
+h1
+{
+    font-size: 48px;
+    font-weight: 900;
+    color: #f9faf8;
+    margin: 0;
+}
+
+.header
+{
+    align-self: center;
+    display: flex;
+    justify-content: space-between;
+}
+
+.info
+{
+    width: 30%;
+}
+
+.sub-heading
+{
+    margin: 0;
+    margin-bottom: 5px;
+}
+
+.sign-up
+{
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 25px;
+}
+
+.image
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 550px;
+    height: 200px;
+    background-color: gray;
+}
+
+.random-info
+{
+    padding: 50px 0;
+}
+
+h2
+{
+    text-align: center;
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+    margin-bottom: 40px;    
+}
+
+.container
+{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.square
+{
+    width: 200px;
+    height: 200px;
+    border-radius: 25px;
+    border: 2px solid #3882f6;
+}
+.sub-text
+{
+    color: gray;
+    width: 200px;
+    text-align: center;
+}
+
+.quote
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 65px;
+    background-color: #e5e7eb;
+}
+
+.quote-text
+{
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+    width:60%;
+    text-align: center;
+}
+
+.author
+{
+    display: block;
+    text-align: right;
+    color: black;
+    font-size: 24px;
+    font-weight: 900;
+    margin-top: 20px;
+}
+
+.call-to-action
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 55px;
+}
+
+.block
+{
+    width: 65%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px;
+    border-radius: 20px;
+}
+
+h3
+{
+    color: white;
+    font-size: 24px;
+    margin: 0;
+}
+
+.white
+{
+    color: white;
+    margin: 0;
+}
+
+.border
+{
+    font-size: 20px;
+    border: 2px solid white;
+}
+
+.text, a
+{
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+.block, .sign-up
+{
+    background-color: #3882f6;
+    cursor: pointer;
+}
+
+header, footer
+{
+    background-color: #1f2937;
+}
+nav, .header
+{
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
